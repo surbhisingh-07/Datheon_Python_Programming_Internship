@@ -162,4 +162,4 @@ Thanks for playing Hangman! Goodbye.
 
 ## Author
 
-- **[Surbhi kumari]** — GitHub: [@your-username](https://github.com/surbhisingh-07)
+- **[Surbhi kumari]** — GitHub: [surbhisingh-07](https://github.com/surbhisingh-07)
