@@ -162,4 +162,4 @@ Thanks for playing Hangman! Goodbye.
 
 ## Author
 
-- **[Your Name Here]** — GitHub: [@your-username](https://github.com/your-username)
+- **[Surbhi kumari]** — GitHub: [@your-username](https://github.com/surbhisingh-07)
