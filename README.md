@@ -1,4 +1,6 @@
-# Hangman Word Guessing Game (Console)
+# TASK 1
+
+## Hangman Word Guessing Game (Console)
 
 [![Play Online](https://img.shields.io/badge/Play%20Online-Launch%20Game-2ea44f?style=for-the-badge)](https://surbhisingh-07.github.io/Hangman_Word_Guessing_Game/)
 
