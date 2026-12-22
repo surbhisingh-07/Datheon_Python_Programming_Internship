@@ -1,6 +1,10 @@
 # Hangman Word Guessing Game (Console)
 
-A clean, modular, beginner-friendly terminal-based **Hangman Word Guessing Game** written in Python 3 using only the standard library.
+[![Play Online](https://img.shields.io/badge/Play%20Online-Launch%20Game-2ea44f?style=for-the-badge)](https://surbhisingh-07.github.io/Hangman_Word_Guessing_Game/)
+
+**[Play the game directly in your browser → https://surbhisingh-07.github.io/Hangman_Word_Guessing_Game/](https://surbhisingh-07.github.io/Hangman_Word_Guessing_Game/)**
+
+A clean, modular, beginner-friendly terminal-based **Hangman Word Guessing Game** written in Python 3 using only the standard library (plus a lightweight browser console via GitHub Pages so anyone can click and play instantly).
 
 ## Description
 
@@ -34,6 +38,7 @@ In this interactive console game, the computer randomly selects a secret English
 ```text
 Hangman_Word_Guessing_Game/
 ├── hangman.py
+├── index.html
 ├── words.txt
 ├── README.md
 └── .gitignore
@@ -48,7 +53,7 @@ Hangman_Word_Guessing_Game/
    *(On some systems, use `python3 --version`.)*
 2. Download or clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/Hangman_Word_Guessing_Game.git
+   git clone https://github.com/surbhisingh-07/Hangman_Word_Guessing_Game.git
    cd Hangman_Word_Guessing_Game
    ```
 3. No additional packages need to be installed.
