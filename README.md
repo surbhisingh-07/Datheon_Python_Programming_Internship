@@ -167,6 +167,22 @@ Play another round? (y/n): n
 Thanks for playing Hangman! Goodbye.
 ```
 
+---
+
+# TASK 2
+
+## Stock Portfolio Performance Tracker (Python CLI + Live Web App)
+
+[![Live on Vercel](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel)](https://stock-portfolio-performance-tracker.vercel.app)
+
+- **Open Live Web App (Vercel):** [stock-portfolio-performance-tracker.vercel.app](https://stock-portfolio-performance-tracker.vercel.app)
+- **Task 2 Folder in This Repo:** [Task_2_Stock_Portfolio_Performance_Tracker](./Task_2_Stock_Portfolio_Performance_Tracker)
+- **Standalone Task 2 Repository:** [surbhisingh-07/Stock-Portfolio-Performance-Tracker](https://github.com/surbhisingh-07/Stock-Portfolio-Performance-Tracker)
+
+Includes the modular Python 3 CLI (`portfolio.py`), the full 503-company S&P 500 metadata dataset (`sp500_companies.csv`), timestamped CSV export (`portfolio_summary.csv`), and the responsive browser web tracker (`index.html`, `styles.css`, `app.js`) with `localStorage` persistence, charts, and CSV/JSON backup & restore. See [Task_2_Stock_Portfolio_Performance_Tracker/README.md](./Task_2_Stock_Portfolio_Performance_Tracker/README.md) for full documentation.
+
+---
+
 ## Author
 
 - **[Surbhi kumari]** — GitHub: [surbhisingh-07](https://github.com/surbhisingh-07)
