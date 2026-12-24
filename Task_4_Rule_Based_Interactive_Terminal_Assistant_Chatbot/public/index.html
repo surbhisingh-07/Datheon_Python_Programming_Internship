@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Support Chatbot — Rule-Based Assistant</title>
+  <meta name="description" content="Interactive web interface for the Python rule-based Student Support Chatbot powered by regex matching and faq_dataset.json." />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Chatbot information">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">&gt;_</div>
+        <div>
+          <h1>Student Support</h1>
+          <p class="brand-sub">Rule-Based Chatbot</p>
+        </div>
+      </div>
+
+      <section class="panel">
+        <h2>Session State</h2>
+        <dl class="state-grid">
+          <div>
+            <dt>Status</dt>
+            <dd id="status-pill" class="pill pill-online">Online</dd>
+          </div>
+          <div>
+            <dt>Turns</dt>
+            <dd id="turn-count">0</dd>
+          </div>
+          <div>
+            <dt>Greeted</dt>
+            <dd id="greeted-state">No</dd>
+          </div>
+          <div>
+            <dt>Last Intent</dt>
+            <dd id="last-intent" class="mono">none</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="panel">
+        <h2>Supported FAQs</h2>
+        <ul id="topics-list" class="topics-list">
+          <li>Operating hours</li>
+          <li>Internship project submission</li>
+          <li>Certificate issuance</li>
+        </ul>
+      </section>
+
+      <section class="panel">
+        <h2>Exit Commands</h2>
+        <div class="command-chips">
+          <code>bye</code>
+          <code>exit</code>
+          <code>quit</code>
+        </div>
+      </section>
+
+      <footer class="sidebar-footer">
+        <p>Powered by Python 3 (<code>chatbot.py</code>) + <code>faq_dataset.json</code>. Zero AI APIs or external ML dependencies.</p>
+        <a
+          href="https://github.com/surbhisingh-07/Rule-Based-Interactive-Terminal-Assistant-Chatbot"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="repo-link"
+        >
+          View Source on GitHub ↗
+        </a>
+      </footer>
+    </aside>
+
+    <main class="chat-window" aria-label="Chat conversation">
+      <header class="terminal-bar">
+        <div class="window-dots" aria-hidden="true">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-amber"></span>
+          <span class="dot dot-green"></span>
+        </div>
+        <div class="terminal-title">student-support-chatbot — python chatbot.py</div>
+        <button id="reset-btn" type="button" class="btn-ghost" title="Start a new chat session">
+          New Chat
+        </button>
+      </header>
+
+      <div id="messages" class="messages" role="log" aria-live="polite"></div>
+
+      <div class="quick-prompts" aria-label="Quick sample questions">
+        <span class="quick-label">Try:</span>
+        <button type="button" class="chip" data-prompt="Hi">Hi</button>
+        <button type="button" class="chip" data-prompt="What are your working hours?">Working hours?</button>
+        <button type="button" class="chip" data-prompt="How do I submit my internship project?">Submit project?</button>
+        <button type="button" class="chip" data-prompt="When will I receive my certificate?">Certificate?</button>
+        <button type="button" class="chip" data-prompt="How long does it take?">Follow-up: How long?</button>
+        <button type="button" class="chip chip-muted" data-prompt="bye">bye</button>
+      </div>
+
+      <form id="chat-form" class="composer" autocomplete="off">
+        <span class="prompt-prefix" aria-hidden="true">You:</span>
+        <input
+          id="user-input"
+          type="text"
+          placeholder="Ask about business hours, project submission, or certificates..."
+          aria-label="Message input"
+          maxlength="500"
+        />
+        <button id="send-btn" type="submit" class="btn-send">Send</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

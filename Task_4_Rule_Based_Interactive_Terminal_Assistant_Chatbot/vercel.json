@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/chat.py": {
+      "includeFiles": "{chatbot.py,faq_dataset.json}",
+      "excludeFiles": "public/**"
+    }
+  }
+}

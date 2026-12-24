@@ -197,6 +197,20 @@ Includes the modular Python 3 CLI (`organizer.py`), isolated `unittest` suite (`
 
 ---
 
+# TASK 4
+
+## Rule-Based Interactive Terminal Assistant / Chatbot (Python CLI + Live Web App)
+
+[![Live on Vercel](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel)](https://student-support-chatbot-surbhi.vercel.app)
+
+- **Open Live Web App (Vercel):** [student-support-chatbot-surbhi.vercel.app](https://student-support-chatbot-surbhi.vercel.app)
+- **Task 4 Folder in This Repo:** [Task_4_Rule_Based_Interactive_Terminal_Assistant_Chatbot](./Task_4_Rule_Based_Interactive_Terminal_Assistant_Chatbot)
+- **Standalone Task 4 Repository:** [surbhisingh-07/Rule-Based-Interactive-Terminal-Assistant-Chatbot](https://github.com/surbhisingh-07/Rule-Based-Interactive-Terminal-Assistant-Chatbot)
+
+Includes the modular Python 3 CLI chatbot (`chatbot.py`), the exact supplied JSON FAQ & greetings dataset (`faq_dataset.json`), zero-dependency Python serverless API (`api/chat.py`), Vercel configuration (`vercel.json`), and the responsive terminal-styled web interface (`public/index.html`, `public/styles.css`, `public/app.js`) supporting regex intent matching, multi-intent queries, contextual follow-ups, exit commands, and full error handling. See [Task_4_Rule_Based_Interactive_Terminal_Assistant_Chatbot/README.md](./Task_4_Rule_Based_Interactive_Terminal_Assistant_Chatbot/README.md) for full documentation.
+
+---
+
 ## Author
 
 - **[Surbhi kumari]** — GitHub: [surbhisingh-07](https://github.com/surbhisingh-07)
