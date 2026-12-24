@@ -183,6 +183,20 @@ Includes the modular Python 3 CLI (`portfolio.py`), the full 503-company S&P 500
 
 ---
 
+# TASK 3
+
+## Automated File Organizer & Cleanup Utility (Python CLI + Live Web App)
+
+[![Live on Vercel](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel)](https://automated-file-organizer-cleanup-ut.vercel.app)
+
+- **Open Live Web App (Vercel):** [automated-file-organizer-cleanup-ut.vercel.app](https://automated-file-organizer-cleanup-ut.vercel.app)
+- **Task 3 Folder in This Repo:** [Task_3_Automated_File_Organizer_Cleanup_Utility](./Task_3_Automated_File_Organizer_Cleanup_Utility)
+- **Standalone Task 3 Repository:** [surbhisingh-07/Automated-File-Organizer-Cleanup-Utility](https://github.com/surbhisingh-07/Automated-File-Organizer-Cleanup-Utility)
+
+Includes the modular Python 3 CLI (`organizer.py`), isolated `unittest` suite (`tests/test_organizer.py`), dependency notes (`requirements.txt`), and the interactive browser preview web app (`web/index.html`, `web/styles.css`, `web/app.js`) with dry-run preview, duplicate renaming, hidden/log file protection, simulated `PermissionError` handling, and downloadable `organizer.log`. See [Task_3_Automated_File_Organizer_Cleanup_Utility/README.md](./Task_3_Automated_File_Organizer_Cleanup_Utility/README.md) for full documentation.
+
+---
+
 ## Author
 
 - **[Surbhi kumari]** — GitHub: [surbhisingh-07](https://github.com/surbhisingh-07)

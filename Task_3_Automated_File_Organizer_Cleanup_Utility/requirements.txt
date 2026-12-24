@@ -1,0 +1,6 @@
+# Automated File Organizer & Cleanup Utility
+# No external third-party packages are required.
+# This project uses only the Python 3 Standard Library:
+#   os, shutil, pathlib, logging, datetime, stat, sys, typing
+#
+# Recommended Python version: Python 3.8+ (compatible through Python 3.15+)

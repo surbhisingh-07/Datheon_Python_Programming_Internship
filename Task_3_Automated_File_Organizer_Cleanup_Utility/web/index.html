@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Automated File Organizer &amp; Cleanup Utility</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <p class="eyebrow">Datheon Python Programming Internship &middot; Task 3</p>
+        <h1>Automated File Organizer &amp; Cleanup Utility</h1>
+        <p class="subtitle">
+          Interactive browser preview of <code>organizer.py</code> &mdash; test extension categorization, duplicate renaming, dry-run mode, exception handling, and <code>organizer.log</code> output safely.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-stack">
+    <section class="panel" aria-label="Workspace controls">
+      <div class="panel-header">
+        <h2>Target Directory Simulator</h2>
+        <div class="pill-row">
+          <span class="pill" id="modeBadge">Simulated Folder: ~/Downloads</span>
+          <span class="pill pill-muted">100% client-side &middot; no files uploaded</span>
+        </div>
+      </div>
+
+      <div class="controls-grid">
+        <form id="addFileForm" class="add-file-form">
+          <label for="fileNameInput" class="sr-only">Add filename</label>
+          <input
+            id="fileNameInput"
+            type="text"
+            placeholder="Add filename (e.g. report.pdf, photo.JPG, backup.tar.gz)"
+            autocomplete="off"
+          />
+          <button type="submit" class="btn btn-secondary">Add File</button>
+        </form>
+
+        <div class="toggles">
+          <label class="toggle">
+            <input type="checkbox" id="skipHiddenToggle" checked />
+            <span>Skip hidden files</span>
+          </label>
+          <label class="toggle">
+            <input type="checkbox" id="simulatePermissionToggle" checked />
+            <span>Simulate locked file error</span>
+          </label>
+        </div>
+      </div>
+
+      <div id="dropZone" class="drop-zone" tabindex="0">
+        <p><strong>Drag &amp; drop files here</strong> to add their filenames to the preview queue (read-only &mdash; files stay untouched on your device), or pick a folder to preview directly.</p>
+        <div class="action-bar">
+          <button type="button" class="btn btn-secondary" id="pickLocalFolderBtn">Inspect Local Folder (Read-Only)</button>
+          <button type="button" class="btn btn-secondary" id="loadSampleBtn">Reset Sample Files</button>
+          <button type="button" class="btn btn-secondary" id="clearFilesBtn">Clear Queue</button>
+        </div>
+      </div>
+
+      <div class="action-bar primary-actions">
+        <button type="button" class="btn btn-secondary" id="previewBtn">1. Preview Organization (Dry-Run)</button>
+        <button type="button" class="btn btn-primary" id="organizeBtn">2. Organize Files</button>
+        <button type="button" class="btn btn-secondary" id="downloadLogBtn" disabled>Download organizer.log</button>
+      </div>
+
+      <div id="confirmBar" class="confirm-bar hidden" role="alert">
+        <p id="confirmText"></p>
+        <div class="confirm-actions">
+          <button type="button" class="btn btn-primary" id="confirmYesBtn">Yes, organize files</button>
+          <button type="button" class="btn btn-secondary" id="confirmNoBtn">Cancel</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="two-col">
+      <div class="panel">
+        <div class="panel-header">
+          <h2>Top-Level Files (<span id="topLevelCount">0</span>)</h2>
+          <span class="caption">Existing category folders are never recursively scanned</span>
+        </div>
+        <ul id="sourceFileList" class="file-list"></ul>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <h2>Execution Summary</h2>
+          <span id="runStatus" class="caption">Ready</span>
+        </div>
+        <pre id="summaryOutput" class="console-box">Click "Preview Organization (Dry-Run)" or "Organize Files" to see the formatted report.</pre>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2 id="foldersHeading">Category Folders</h2>
+        <span class="caption">Created dynamically only when required</span>
+      </div>
+      <div id="categoryGrid" class="category-grid"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Live <code>organizer.log</code></h2>
+        <span class="caption">Structured timestamp, action, source, destination &amp; error trail</span>
+      </div>
+      <pre id="logOutput" class="console-box log-box">No log entries yet.</pre>
+    </section>
+
+    <section class="panel rules-panel">
+      <div class="panel-header">
+        <h2>Categorization Rules (Exact Parity with <code>organizer.py</code>)</h2>
+        <a href="https://github.com/surbhisingh-07/Automated-File-Organizer-Cleanup-Utility/blob/main/tests/test_organizer.py" target="_blank" rel="noopener noreferrer" class="text-link">View Unit Tests &rarr;</a>
+      </div>
+      <div id="rulesGrid" class="rules-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Built by <strong>Surbhi Singh</strong> &middot; Datheon Python Programming Internship (Task 3)</p>
+      <p>
+        <a href="https://github.com/surbhisingh-07/Automated-File-Organizer-Cleanup-Utility" target="_blank" rel="noopener noreferrer">Repository</a>
+        &middot;
+        <a href="https://github.com/surbhisingh-07/Automated-File-Organizer-Cleanup-Utility/blob/main/README.md" target="_blank" rel="noopener noreferrer">README</a>
+        &middot;
+        <a href="https://github.com/surbhisingh-07" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
